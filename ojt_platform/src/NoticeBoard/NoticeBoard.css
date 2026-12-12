@@ -1,0 +1,147 @@
+.hero-notice-box {
+    background: rgba(255, 255, 255, 0.94);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(15, 23, 42, 0.14);
+    border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.16);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 450px;
+    width: 100%;
+}
+
+/* 2 Column Header Tabs - Default White */
+.notice-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #ffffff;
+    border-bottom: 1px solid #cbd5e1;
+    flex-shrink: 0;
+}
+
+.notice-tab {
+    padding: 1rem 0.85rem;
+    border: none;
+    background: #ffffff;
+    color: #0f172a;
+    font-size: 0.96rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.22s ease, color 0.22s ease;
+    border-bottom: 3px solid transparent;
+}
+
+.notice-tab:first-child {
+    border-right: 1px solid #e2e8f0;
+}
+
+.notice-tab:hover {
+    background: #f1f5f9;
+    color: #0f3d7a;
+}
+
+/* Click karne par color white se change hoga */
+.notice-tab.is-active {
+    background: #0f3d7a;
+    color: #ffffff;
+    border-bottom-color: #ea580c;
+}
+
+/* Auto + Manual Scrolling Notice Area */
+.notice-viewport {
+    position: relative;
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 0.65rem 1.15rem;
+    background: #ffffff;
+    scrollbar-width: thin;
+    scrollbar-color: #94a3b8 #f1f5f9;
+}
+
+.notice-viewport::-webkit-scrollbar {
+    width: 6px;
+}
+
+.notice-viewport::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+.notice-viewport::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 999px;
+}
+
+.notice-viewport::-webkit-scrollbar-thumb:hover {
+    background: #0f3d7a;
+}
+
+.notice-marquee-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.notice-item {
+    padding: 0.85rem 0.6rem;
+    background: #ffffff;
+    border-bottom: 1px dashed #cbd5e1;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.notice-item:hover {
+    background: #f8fafc;
+}
+
+.notice-item.is-selected {
+    background: #eff6ff;
+    border-left: 3px solid #0f3d7a;
+}
+
+.notice-meta {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.3rem;
+}
+
+.notice-date {
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #64748b;
+}
+
+.notice-badge {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding: 0.12rem 0.5rem;
+    border-radius: 999px;
+    background: #dbeafe;
+    color: #1e40af;
+}
+
+.notice-title {
+    display: block;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #0f172a;
+    text-decoration: none;
+    line-height: 1.45;
+}
+
+.notice-title:hover {
+    color: #0f3d7a;
+    text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+    .hero-notice-box {
+        height: 360px;
+    }
+}
